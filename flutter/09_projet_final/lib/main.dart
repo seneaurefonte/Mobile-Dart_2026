@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'screens/home_screen.dart';
+import '04_navigation/app_routes.dart';
 
 void main() {
   runApp(const FinalProjectApp());
@@ -22,7 +22,8 @@ class FinalProjectApp extends StatelessWidget {
         primarySwatch: Colors.indigo,
         visualDensity: VisualDensity.adaptivePlatformDensity,
       ),
-      home: const HomeScreen(),
+      initialRoute: AppRoutes.home,
+      onGenerateRoute: generateRoute,
     );
   }
 }

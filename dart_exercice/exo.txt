@@ -1,0 +1,38 @@
+
+Expression de Besoin : Gestion des Notes des Étudiants
+    print('\nQue souhaitez-vous faire ?');
+    print('1. Ajouter un etudiant');
+    print('2. Afficher les Etudiant');
+    print('3. Ajouter une note à un etudiant');
+    print('4. Afficher les  notes  un étudiant avec l’appreciations');
+    print('4. Supprimer un Etudiant');
+    print('5. Afficher le Meilleur etudiants ');
+    print('6. Afficher la moyenne de la classe');
+    print('7. Quitter');
+
+Contraintes : 
+Model: 
+Une Personne est caractérisé par son (id,nom,age)
+Un Étudiant hérite d’une personne et à des notes 
+Une note est caractérisée par (matiere et la valeur)
+En utilisant les principes SOLID  , utiliser l’architecture MVC ci dessous: 
+├── models/
+│   ├── personne.dart
+│   ├── etudiant.dart
+│   └── note.dart
+├── views/
+│   └── etudiant_view.dart
+├── controllers/
+│   └── etudiant_controller.dart
+├── repositories/
+│   └── etudiant_repository.dart
+├── interfaces/
+│   └── etudiant_repository_interface.dart
+├── mixins/
+│   └── calculable.dart
+── enums/
+│   └── appreciation.dart
+└── main.dart
+
+Stockage
+Les données sont stockées dans une liste
